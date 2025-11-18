@@ -1,0 +1,3 @@
+libgcompat
+freetype-dev
+libgomp
